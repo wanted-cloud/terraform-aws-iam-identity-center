@@ -15,7 +15,11 @@ This repository represents a template for a Terraform building block module as w
 
 ## Requirements
 
-No requirements.
+The following requirements are needed by this module:
+
+- <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.9)
+
+- <a name="requirement_aws"></a> [aws](#requirement\_aws) (5.100.0)
 
 ## Providers
 
